@@ -1,22 +1,23 @@
 # Hi, I'm Michał Imiołek 
 
-I'm a Computer Science student based in Kraków, Poland, focused on software development, game development, and interactive web applications. I enjoy turning ideas into working projects — from C++ game loops to browser-based games and web apps.
+I'm a Technical Computer Science student based in Kraków, Poland, focused on game development, low-level programming, embedded systems, and interactive web applications. I enjoy turning ideas into working projects — from C/C++ and microcontroller code to browser-based games and web apps.
 
 ## Education
 
 **AGH University of Krakow** *(2025 – present)*  
 *Faculty of Metals Engineering and Industrial Computer Science (WIMiIP)*  
 * **Major:** Technical Computer Science
-* **Focus:** Programming fundamentals, algorithms, software engineering, and practical project work
+* **Focus:** Programming fundamentals, OOP, algorithms, low-level programming, embedded systems, and software engineering
 
 *Previously: Math & Physics profile, I LO im. Króla Kazimierza Wielkiego in Bochnia (2021–2025)*
 
 ## Skills & Tools
 
-* **Programming Languages:** C, C++, JavaScript, HTML
-* **Game Dev & Libraries:** Godot Engine, SFML
-* **Web & Hosting:** Firebase, Netlify
-* **Tools & Environments:** Visual Studio 2022, Git, GitHub
+* **Programming Languages:** C (low-level), C++ (OOP, STL), Assembly (low-level), JavaScript, HTML
+* **Game Dev & Libraries:** Godot Engine, SFML, HTML5 Canvas
+* **Web & Hosting:** Firebase (Realtime Database), Netlify
+* **Embedded Systems:** STM32 (Keil uVision 5), Arduino Uno (C++)
+* **Tools & Environments:** Visual Studio 2022, Arduino IDE, GCC/G++, GDB, (CMake), Git, GitHub
 * **Spoken Languages:** Polish (native), English (B2/B2+), German (basic)
 
 ## Projects
