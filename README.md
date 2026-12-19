@@ -11,7 +11,7 @@ I'm a Computer Science student based in Kraków, Poland, focused on software dev
 
 *Previously: Math & Physics profile, I LO im. Króla Kazimierza Wielkiego in Bochnia (2021–2025)*
 
-## 🛠️ Skills & Tools
+## Skills & Tools
 
 * **Programming Languages:** C, C++, JavaScript, HTML
 * **Game Dev & Libraries:** Godot Engine, SFML
@@ -21,20 +21,14 @@ I'm a Computer Science student based in Kraków, Poland, focused on software dev
 
 ## Projects
 
-* **[Project Name – Godot Game]** | [GitHub](https://github.com/YOUR-USERNAME/repo-name) · [Play Demo](https://your-demo-link)  
-  A game built with **Godot Engine**. *[1–2 sentences: core gameplay mechanic, physics, UI, or state management.]*
-
-* **[Project Name – C++ & SFML]** | [GitHub](https://github.com/YOUR-USERNAME/repo-name)  
-  A game or simulation developed in **C++** using **SFML** in **Visual Studio 2022**. *[1–2 sentences: game loop, delta time, collision handling, or resource management.]*
-
-* **[Project Name – Web App]** | [Live Demo](https://your-netlify-or-firebase-link)  
-  A web project deployed with **Netlify** and **Firebase**. *[1–2 sentences on what the app does. Keep "(private repository, code available on request)" if the code isn't public.]*
+* **Gra Mafia – Online Multiplayer Game (v.beta)** | [GitHub](https://github.com/mimiolek22/Gra-Mafia) · [Live Demo](https://gra-mafia.netlify.app/)  
+  A browser-based multiplayer adaptation of the Mafia party game featuring original, custom-designed roles and role mechanics. Built with **JavaScript**, **HTML**, and **Firebase** (with **Claude** used as an AI assistant during development) and deployed on **Netlify**. Features access-password protection, room creation and joining via room codes, a lobby with player lists, host controls, timed game phases, secret role assignment, temporary investigation results, and reconnection handling when the server connection drops.
 
 ## Interests
 
 * **Sports & Achievements:** Triathlon, with a particular focus on swimming
   * **IRONMAN Kraków (Relay):** 1st place (2025), 3rd place (2026)
-  * **Iron Dragon Triathlon (Team):** 3 consecutive podium finishes, taking every spot on the podium (2nd, 1st, and 3rd place)
+  * **Iron Dragon Triathlon (Team):** 3 consecutive podium finishes, taking every spot on the podium (2nd, 3rd and 1st place)
 * **Games:** Strategy games
 * **Finance:** Stock market, foreign exchange, and cryptocurrencies
 
